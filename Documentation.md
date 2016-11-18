@@ -27,8 +27,9 @@ Removes the pool with the name `poolName`
 `getPool(String poolName)`  
 Returns the LootPool with the name `poolName`  
 
-*Pool Names*
-Pools you add have whatever name you give them. You should avoid using the words "main" or "pool" in your pool names, otherwise LootTweaker may think they are default pools and they will not behave the way you expect. If you want to know whether a name will cause this problem, you can use any regex matcher with the regex string (?:^(?:main$|pool[1-9]+)$)+  
+*Pool Names*  
+Pools you add have whatever name you give them. The first default pool in a table is named main. Successive pools are named in the format poolX, where X is a number that starts at 1 and increments for each pool.  
+You should avoid using the words "main" or "pool" in your pool names, otherwise LootTweaker may think they are default pools and they will not behave the way you expect. If you want to know whether a name will cause this problem, you can use any regex matcher with the regex string (?:^(?:main$|pool[1-9]+)$)+  
 
 **LootPool methods**  
 There are several methods that can be called on a LootPool. They are listed and briefly explained below.  
@@ -65,3 +66,16 @@ Equivalent to `addLootTableEntry(tableName, weightIn, qualityIn, "");`
 `addLootTableEntry(String tableName, int weightIn)`  
 Equivalent to `addLootTableEntry(tableName, weightIn, 1);`  
 
+**Example script**
+>import loottweaker.vanilla.LootTables;  
+>import loottweaker.vanilla.loot.LootTable;  
+>import loottweaker.vanilla.loot.LootPool;  
+>  
+>val sheep = LootTables.getTable("minecraft:entities/sheep");  
+>val pool1 = sheep.getPool("pool1");  
+>sheep.addPool("appleLoot", 1, 1, 1, 1);  
+>val appleLoot = sheep.getPool("appleLoot");  
+>  
+>pool1.removeItemEntry(<minecraft:mutton>);  
+>appleLoot.addItemEntry(<minecraft:apple> * 3, 20, 1, [], ["condition: killed_by_player"]);  
+This example script will prevent sheep from dropping mutton. It will also cause sheep to drop 3 apples when killed by a player, the weight of the drop is 20 and the quality(Determines the effect of Luck) is 1.
