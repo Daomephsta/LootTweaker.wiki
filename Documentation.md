@@ -9,7 +9,7 @@ loottweaker.vanilla.loot.LootPool
 Next I recommend reading [this](http://minetweaker3.powerofbytes.com/wiki/Tutorial:Basic_Recipes#Using_variables). LootTweaker was designed to be used with vars and vals.  
 
 The first thing you need to do is get the table you want to modify, and assign it to a val so you can use it later. I'll use the sheep loot table as an example.  
-`val sheep = LootTables.getTable("minecraft:entities/sheep/black");` 
+`val sheep = LootTables.getTable("minecraft:entities/sheep");` 
 This method returns a LootTable. 
 
 **LootTable methods**  
