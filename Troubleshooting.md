@@ -1,0 +1,2 @@
+**I can't remove a mod-added drop from an entity.**
+That mod isn't using the loot table system to add it's drops. Try using mods.droptweaker.Drops.removeEntityDrop(String entityName, IItemStack drop) to remove the drop instead.
