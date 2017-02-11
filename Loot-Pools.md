@@ -40,7 +40,7 @@ Equivalent to `addItemEntry(stack, weightIn, 1);`
 
 `addLootTableEntry(String tableName, int weightIn, int qualityIn, String[] conditions)`  
 Adds the specified loot table to the pool as an entry, with the specified weight, quality, functions and conditions.  
-weight, quality, functions and conditions are explained on the MC Wiki page linked at the top. Only supports JSON format conditions.
+weight, quality, functions and conditions are explained on the MC Wiki page linked  in [Getting Started](https://github.com/Leviathan143/LootTweaker/wiki/Getting-Started). Only supports JSON format conditions.
 
 `addLootTableEntry(String tableName, int weightIn, int qualityIn, LootCondition[] conditions)`  
 Adds the specified loot table to the pool as an entry, with the specified weight, quality, functions and conditions. Only supports conditions created using the Conditions helper class.  
