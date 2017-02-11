@@ -5,7 +5,8 @@ There are several methods that can be called on a LootTable. They are listed and
 Removes all loot from the loot table. This includes any loot added by a script before this command was run  
 
 `addPool(String poolName, int minRolls, int maxRolls, int minBonusRolls, int maxBonusRolls)`  
-Adds a new pool with the name `poolName`. The rest of the parameters are explained on the MC Wiki page I linked at the top. Returns the created pool.
+Adds a new pool with the name `poolName`. The rest of the parameters are explained on the MC Wiki page I linked in [Getting Started](https://github.com/Leviathan143/LootTweaker/wiki/Getting-Started).  
+
 
 `removePool(String poolName)`  
 Removes the pool with the name `poolName`   
