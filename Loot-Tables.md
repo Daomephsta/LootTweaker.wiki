@@ -13,6 +13,8 @@ Removes the pool with the name `poolName`
 `getPool(String poolName)`  
 Returns the LootPool with the name `poolName`  
 
+Look at [Loot Pools](https://github.com/Leviathan143/LootTweaker/wiki/Loot-Pools) to see what you can do with a LootPool.
+
 *Pool Names*  
 Pools you add have whatever name you give them. The first default pool in a table is named main. Successive pools are named in the format poolX, where X is a number that starts at 1 and increments for each pool.  
 You should avoid using the words "main" or "pool" in your pool names, otherwise LootTweaker may think they are default pools and they will not behave the way you expect. If you want to know whether a name will cause this problem, you can use any regex matcher with the regex string (?:^(?:main$|pool[1-9]+)$)+  
