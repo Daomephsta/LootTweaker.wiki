@@ -54,3 +54,67 @@ Equivalent to `addLootTableEntry(tableName, weightIn, qualityIn, "");`
 
 `addLootTableEntry(String tableName, int weightIn)`  
 Equivalent to `addLootTableEntry(tableName, weightIn, 1);`  
+
+**Condition and function formatting**
+Conditions and functions should be supplied to methods as arrays of JSON strings and/or [helper class methods](https://github.com/Leviathan143/LootTweaker/wiki/Helper-Classes). Do not supply the conditions as part of a parent tag.
+Invalid:
+```
+[
+ {
+ "functions":  
+  [
+   {
+   "count": 
+    {
+    "min": 0.0,
+    "max": 2.0
+    },
+   "function": "minecraft:set_count"
+   }
+  ]
+ }
+]
+```
+```
+[
+   {
+   "count": 
+    {
+    "min": 0.0,
+    "max": 2.0
+    },
+   "function": "minecraft:set_count"
+   }
+]
+```
+```
+[
+   "count": 
+    {
+    "min": 0.0,
+    "max": 2.0
+    },
+   "function": "minecraft:set_count"
+]
+```
+Valid:
+```
+[
+   ""count": 
+    {
+    "min": 0.0,
+    "max": 2.0
+    },
+   "function": "minecraft:set_count""
+]
+```
+```
+[
+   "count: 
+    {
+    min: 0.0,
+    max: 2.0
+    },
+   function: 'minecraft:set_count'"
+]
+```
