@@ -97,6 +97,16 @@ Invalid:
    "function": "minecraft:set_count"
 ]
 ```
+```
+[
+   count: 
+    {
+    min: 0.0,
+    max: 2.0
+    },
+   function: 'minecraft:set_count'
+]
+```
 Valid:
 ```
 [
