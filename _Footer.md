@@ -1,0 +1,2 @@
+**Condition and function formatting**
+Conditions and functions should be supplied to methods as arrays of JSON strings and/or [helper class methods](https://github.com/Leviathan143/LootTweaker/wiki/Helper-Classes).
