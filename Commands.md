@@ -20,4 +20,4 @@ LootTweaker adds the command `/mt loottables`. This page details how to use that
     *Example:* `/mt loottables list`
 
 **Dump location:**  
-Dumped loot tables can be found at `*minecraftRootFolder*/dumps`. The folder structure is the same one used in resourcepacks, so the loot table `minecraft:chests/simple_dungeon` would be found at `*minecraftRootFolder*/dumps/minecraft/chests/simple_dungeon.json`.
+Dumped loot tables can be found at *minecraftRootFolder*/dumps. The folder structure is the same one used in resourcepacks, so the loot table `minecraft:chests/simple_dungeon` would be found at *minecraftRootFolder*/dumps/minecraft/chests/simple_dungeon.json.
