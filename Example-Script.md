@@ -14,7 +14,5 @@
 >
 >//Remove Mutton from "pool1"  
 >pool1.removeItemEntry(<minecraft:mutton>);  
->//Add three apples to "appleLoot" with a "killed_by_player" condition  
->appleLoot.addItemEntry(<minecraft:apple> * 3, 20, 1, [], ["condition: killed_by_player"]);  
 
 This example script will prevent sheep from dropping mutton. It will also cause sheep to drop 3 apples when killed by a player, the weight of the drop is 20 and the quality(Determines the effect of Luck) is 1.
