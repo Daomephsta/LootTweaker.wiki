@@ -6,11 +6,18 @@ LootTweaker adds the command `/mt loottables`. This page details how to use that
 `/mt loottables [option] [option parameters]`
 
 **Options:**  
-* `all` - dumps all lootables  
-    *Parameters:* None
-* `entity` -   
-    *Parameters:* [entityName]
+* `all` - dumps all loot tables  
+    *Parameters:* None  
+    *Example:* `/mt loottables all`
+* `entity` - dumps the loot table associated with the named entity. Some entities don't have a loot table(e.g The Wither).
+    *Parameters:* [entityName]  
+    *Example:* `/mt loottables entity Skeleton`
 * `byName`  
-    *Parameters:* [tableLocation]
+    *Parameters:* [tableLocation]  
+    *Example:* `/mt loottables byName minecraft:chests/simple_dungeon`
 * `list`  
-    *Parameters:* None
+    *Parameters:* None  
+    *Example:* `/mt loottables list`
+
+**Dump location:**  
+Dumped loot tables can be found at *minecraftRootFolder*/dumps. The folder structure is the same one used in resourcepacks, so the loot table **minecraft:chests/simple_dungeon** would be found at *minecraftRootFolder*/dumps/minecraft/chests/simple_dungeon.json.
