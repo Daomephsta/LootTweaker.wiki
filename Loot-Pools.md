@@ -107,7 +107,6 @@ Invalid:
    function: 'minecraft:set_count'
 ]
 ```
-Valid:
 ```
 [
    ""count": 
@@ -118,6 +117,7 @@ Valid:
    "function": "minecraft:set_count""
 ]
 ```
+Valid:
 ```
 [
    "count: 
