@@ -27,8 +27,8 @@ sweetLoot.addItemEntryHelper(\<minecraft:potato\>, 20, 1, [], [Conditions.parse(
 sweetLoot.addItemEntryHelper(\<minecraft:carrot\>, 20, 1, [Functions.setCount(2, 5)], []);  
 //Drop 3-9 redstone  
 sweetLoot.addItemEntryJSON(\<minecraft:redstone\>, 20, 1, ["count: {min: 3.0, max: 9.0}, function: 'minecraft:set_count'"], []);  
-//Drop 1-3 iron swords with 10-20 damage  
-sweetLoot.addItemEntryHelper(\<minecraft:iron_sword\>, 20, 1, [Functions.parse("count: {min: 1.0, max: 3.0}, function: 'minecraft:set_count'"), Functions.setDamage(10, 20)], []);  
+//Drop 1-3 iron swords with 10-15% damage
+sweetLoot.addItemEntryHelper(\<minecraft:iron_sword\>, 20, 1, [Functions.parse("count: {min: 0.1, max: 0.15}, function: 'minecraft:set_count'"), Functions.setDamage(10, 20)], []);
 >
 >//Add a new pool called "pigLoot" and store it for later use  
 val pigLoot = sheep.addPool("pigLoot", 1, 1, 1, 1);  
