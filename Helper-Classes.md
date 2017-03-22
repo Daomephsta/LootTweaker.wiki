@@ -14,6 +14,9 @@ Returns a *killed_by_player* condition that is true if the entity was killed by 
 `LootCondition killedByNonPlayer()`
 Returns a *killed_by_player* condition that is true if the entity was killed by a non-player
 
+`LootCondition parse(String json)`
+Returns the passed JSON string as a LootCondition.
+
 *entity_properties* and *entity_scores* do not have helper methods as they are too complex.
 
 # **Functions**
@@ -40,5 +43,8 @@ Parses the supplied JSON string into NBT and returns a *set_nbt* function that u
 
 `LootFunction smelt()`
 Returns a *furnace_smelt* function
+
+`LootFunction parse(String json)`
+Returns the passed JSON string as a LootFunction.
 
 *set_attributes* does not have a helper method as it is too complex
