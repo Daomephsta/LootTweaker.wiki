@@ -11,7 +11,7 @@ Parses the condition string array and adds the conditions to the pool. Only supp
 Removes the specified stack from the pool  
 
 `removeLootTableEntry(String tableName) `  
-Removes the specified loot table entry from the pool  
+Removes the specified loot table entry from the pool. This is NOT for removing items from a pool, it is for removing references to other loot tables.    
 
 `removeEntry(String entryName)`  
 Removes the specified entry from the pool  
