@@ -16,6 +16,10 @@ val sweetLoot = sheep.addPool("sweetLoot", 1, 1, 1, 1);
 >
 >//Remove Mutton from "main"  
 main.removeItemEntry(\<minecraft:mutton\>);  
+//Set the rolls property to a minimum of 3 and a maximum of 6
+main.setRolls(3, 6);
+//Set the bonusRolls property to a minimum of 0 and a maximum of 2
+main.setBonusRolls(0, 2);
 >
 >//Drop 3 apples when killed by a player  
 sweetLoot.addItemEntryHelper(\<minecraft:apple\> * 3, 20, 1, [], [Conditions.killedByPlayer()]);  
