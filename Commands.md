@@ -9,7 +9,7 @@ LootTweaker adds the command `/mt loottables`. This page details how to use that
 * `all` - dumps all loot tables  
     *Parameters:* None  
     *Example:* `/mt loottables all`
-* `entity` - dumps the loot table associated with the named entity. Some entities don't have a loot table(e.g The Wither).
+* `entity` - dumps the loot table associated with the named entity. Some entities don't have a loot table(e.g The Wither).  
     *Parameters:* [entityName]  
     *Example:* `/mt loottables entity Skeleton`
 * `byName` - dumps the loot table at the specified location
