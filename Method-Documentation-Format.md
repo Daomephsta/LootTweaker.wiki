@@ -2,8 +2,7 @@
 Methods on the documentation pages follow the format `name(arguments)`, where `arguments` is a comma seperated list of items that follow the format `argType argName`.
 
 ### Common argument types
-* IItemStack
-* IIngredient
-* String
-* int
-* float
+* IItemStack - An item stack with metadata, size & NBT data. This is the Java representation of something like this `<minecraft:apple>`. [More info](https://crafttweaker.readthedocs.io/en/latest/#Vanilla/Items/IItemStack/#iitemstack)
+* String - A string of characters, such as `"Alice"`, `"Bob"` or `"Hello World!"`.
+* int - An integer from -2^31 to 2^31 - 1. [More info](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)
+* float - A decimal number. [More info](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)
