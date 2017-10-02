@@ -1,5 +1,5 @@
 JSON can be verbose and difficult to write. The classes Conditions(loottweaker.vanilla.loot.Conditions) and Functions(loottweaker.vanilla.loot.Functions) can help. They allow you to generate simple conditions/functions.
-If you wish to use complex conditions/functions or conditional functions you still have to write them in JSON however.  
+If you wish to use complex conditions/functions or conditional functions you still have to write them in JSON however. The method documentation format is explained [here](https://github.com/Leviathan143/LootTweaker/wiki/Method-Documentation-Format).  
 
 # **Conditions**
 `LootCondition randomChance(float chance)`
