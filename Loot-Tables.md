@@ -1,5 +1,5 @@
 **Methods**  
-There are several methods that can be called on a LootTable. They are listed and briefly explained below.  
+There are several methods that can be called on a LootTable. They are listed and briefly explained below. The documentation format is explained [here](https://github.com/Leviathan143/LootTweaker/wiki/Method-Documentation-Format).  
 
 `clear()`  
 Removes all loot from the loot table. This includes any loot added by a script before this command was run  
