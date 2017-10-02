@@ -1,5 +1,5 @@
 **Methods**  
-There are several methods that can be called on a LootPool. They are listed and briefly explained below.  
+There are several methods that can be called on a LootPool. They are listed and briefly explained below. The documentation format is explained [here](https://github.com/Leviathan143/LootTweaker/wiki/Method-Documentation-Format).    
 
 `addConditionsJSON(String[] conditions)`  
 Parses the condition string array and adds the conditions to the pool. Only supports JSON format conditions.
