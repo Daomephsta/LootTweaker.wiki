@@ -6,3 +6,6 @@ Methods on the documentation pages follow the format `name(arguments)`, where `a
 * String - A string of characters, such as `"Alice"`, `"Bob"` or `"Hello World!"`.
 * int - An integer from -2^31 to 2^31 - 1. [More info](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)
 * float - A decimal number. [More info](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)
+
+### Arrays  
+Arrays look the same as types, except the type of the array is followed by '[]'. For example an array of strings would be 'String[]'.
