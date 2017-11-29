@@ -26,24 +26,39 @@ Adds the specified stack to the pool with the specified weight, quality, functio
 Only supports conditions & functions created using the Conditions & Functions helper classes, respectively.
 JSON conditions can be parsed into LootConditions using Conditions.parse(). JSON functions can be parsed into LootFunctions using Functions.parse().
 
-`addItemEntry(IItemStack stack, int weightIn, int qualityIn)`  
-Equivalent to `addItemEntry(stack, weightIn, qualityIn, "", "");`  
+`addItemEntry(IItemStack stack, int weightIn, int qualityIn, @Optional String name)`  
+Equivalent to `addItemEntryJSON(stack, weightIn, qualityIn, "", "");`  
 
-`addItemEntry(IItemStack stack, int weightIn)`  
+`addItemEntry(IItemStack stack, int weightIn, @Optional String name)`  
 Equivalent to `addItemEntry(stack, weightIn, 1);`  
 
-`addLootTableEntryJSON(String tableName, int weightIn, int qualityIn, String[] conditions)`  
-Adds the specified loot table to the pool as an entry, with the specified weight, quality, functions and conditions.  
+`addLootTableEntryJSON(String tableName, int weightIn, int qualityIn, String[] conditions, @Optional String name)`  
+Adds the specified loot table to the pool as an entry, with the specified weight, quality, functions, conditions and name.  
 weight, quality, functions and conditions are explained on the MC Wiki page linked  in [Getting Started](https://github.com/Leviathan143/LootTweaker/wiki/Getting-Started). Only supports JSON format conditions.
 
-`addLootTableEntryHelper(String tableName, int weightIn, int qualityIn, LootCondition[] conditions)`  
-Adds the specified loot table to the pool as an entry, with the specified weight, quality, functions and conditions. Only supports conditions created using the Conditions helper class. JSON conditions can be parsed into LootConditions using Conditions.parse().
+`addLootTableEntryHelper(String tableName, int weightIn, int qualityIn, LootCondition[] conditions, @Optional String name)`  
+Adds the specified loot table to the pool as an entry, with the specified weight, quality, functions, conditions and name. Only supports conditions created using the Conditions helper class. JSON conditions can be parsed into LootConditions using Conditions.parse().
 
-`addLootTableEntry(String tableName, int weightIn, int qualityIn)`  
+`addLootTableEntry(String tableName, int weightIn, int qualityIn, @Optional String name)`  
 Equivalent to `addLootTableEntry(tableName, weightIn, qualityIn, "");`  
 
-`addLootTableEntry(String tableName, int weightIn)`  
+`addLootTableEntry(String tableName, int weightIn, @Optional String name)`  
 Equivalent to `addLootTableEntry(tableName, weightIn, 1);`  
+
+`addEmptyEntry(int weight, @Optional String name)`  
+Equivalent to `addEmptyEntry(weightIn, 1);`  
+
+`addEmptyEntry(int weight, int quality, @Optional String name)`  
+Equivalent to `addEmptyEntryJSON(weightIn, 1, "", "");`  
+
+`addEmptyEntryJSON(int weight, int quality, String[] conditions, @Optional String name)`   
+Adds an empty entry to the pool, with the specified weight, quality, functions, conditions and name.  
+weight, quality, functions and conditions are explained on the MC Wiki page linked  in [Getting Started](https://github.com/Leviathan143/LootTweaker/wiki/Getting-Started). Only supports JSON format conditions. Empty entries generate no loot when picked.  
+
+`addEmptyEntryHelper(int weight, int quality, ZenLootConditionWrapper[] conditions, @Optional String name)`  
+Adds an empty entry to the pool with the specified weight, quality, functions and conditions.
+Only supports conditions & functions created using the Conditions & Functions helper classes, respectively.
+JSON conditions can be parsed into LootConditions using Conditions.parse(). JSON functions can be parsed into LootFunctions using Functions.parse(). Empty entries generate no loot when picked.  
 
 `setRolls(float min, float max)`  
 Sets the rolls property of the pool to the specified value  
