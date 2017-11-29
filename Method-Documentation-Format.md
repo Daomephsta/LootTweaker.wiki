@@ -9,3 +9,8 @@ Methods on the documentation pages follow the format `name(arguments)`, where `a
 
 ### Arrays  
 Arrays look the same as types, except the type of the array is followed by '[]'. For example an array of strings would be 'String[]'.
+
+### Optional arguments
+If an argument has @Optional before it (e.g @Optional String name), it's optional. If you do not specify a value, LootTweaker will generate one. For example, `addItemEntry(IItemStack stack, int weightIn, @Optional String name)` can be called in 2 ways:
+* pool.addItemEntry(<minecraft:apple>, 5, "not_an_orange");
+* pool.addItemEntry(<minecraft:apple>, 5);
