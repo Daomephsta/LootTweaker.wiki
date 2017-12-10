@@ -6,7 +6,7 @@
 * [[Removing Loot]]
 * [[Adding Loot (Basic)]]
 * [[Adding Loot (Advanced)]]
-* [[Advanced Conditions & Functions]]
+* [[Advanced Conditions and Functions]]
  
 **Method Documentation**
 * [[Method Documentation Format]]  
