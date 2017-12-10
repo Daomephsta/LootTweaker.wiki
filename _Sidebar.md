@@ -2,9 +2,11 @@
 [[Getting Started]]  
 [[Commands]]  
 **Tutorials (Under Construction)**
+* [[Standard Script Structure]]
 * [[Removing Loot]]
 * [[Adding Loot (Basic)]]
 * [[Adding Loot (Advanced)]]
+* [[Advanced Conditions & Functions]]
  
 **Method Documentation**
 * [[Method Documentation Format]]  
