@@ -12,7 +12,7 @@ LootTweaker adds the command `/mt loottables`. This page details how to use that
 * `target` - dumps the loot table associated with the targeted object. If it's a loot container, note that they lose their loot table data after they are first opened. Some entities don't have a loot table(e.g The Wither).  
     *Parameters:* None  
     *Example:* `/mt loottables target`
-* `byName` - dumps the loot table at the specified location
+* `byName` - dumps the loot table at the specified location  
     *Parameters:* [tableLocation]  
     *Example:* `/mt loottables byName minecraft:chests/simple_dungeon`
 * `list` - lists all loot tables.  
