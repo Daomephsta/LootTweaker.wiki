@@ -1,4 +1,6 @@
-The Forge loot table format is fully compatible with vanilla and almost identical to the vanilla loot table format. The only difference is that Forge requires pools and entries to have names. Pool names must be unique within their parent table, and entry names must be unique within their parent pool. When adding entries using LootTweaker, you do not need to ensure the names of entries are unique. LootTweaker will handle this itself, and autogenerate a name if you do not provide one. You **do** however, need to ensure that the names of any pools you add using LootTweaker are unique.  
+The Forge loot table format is fully compatible with vanilla and almost identical to the vanilla loot table format. The only difference is that Forge requires pools and entries to have names.  
+
+ Pool names must be unique within their parent table, and entry names must be unique within their parent pool. When adding entries using LootTweaker, you do not need to ensure the names of entries are unique. LootTweaker will handle this itself, and autogenerate a name if you do not provide one. You **do** however, need to ensure that the names of any pools you add using LootTweaker are unique.  
 
 **Default names**  
 If no name is supplied, Forge defaults to using the following:  
