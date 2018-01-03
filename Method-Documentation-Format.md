@@ -1,4 +1,4 @@
-Methods on the documentation pages follow the format `name(arguments)`, where `arguments` is a comma seperated list of items that follow the format `argType argName`.
+Methods on the documentation pages follow the format `name(arguments)`, where `arguments` is a comma separated list of items that follow the format `argType argName`.
 
 ### Common argument types
 * IItemStack - An item stack with metadata, size & NBT data. This is the Java representation of something like this `<minecraft:apple>`. [More info](https://crafttweaker.readthedocs.io/en/latest/#Vanilla/Items/IItemStack/#iitemstack)
