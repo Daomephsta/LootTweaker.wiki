@@ -14,6 +14,6 @@
 * [[Loot Pools]]  
 * [[Helper Classes]]  
 
-[[Tips And Tricks]]
+[[Tips And Tricks]]  
 [[Example Script]]  
 [[Troubleshooting]]  
