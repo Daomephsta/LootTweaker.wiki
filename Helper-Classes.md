@@ -1,5 +1,5 @@
 JSON can be verbose and difficult to write. The classes Conditions(loottweaker.vanilla.loot.Conditions) and Functions(loottweaker.vanilla.loot.Functions) can help. They allow you to generate simple conditions/functions.
-If you wish to use complex conditions/functions or conditional functions you still have to write them in JSON however. The method documentation format is explained [here](https://github.com/Leviathan143/LootTweaker/wiki/Method-Documentation-Format).  
+If you wish to use complex conditions/functions or conditional functions you still have to write them in JSON however. The method documentation format is explained [here](https://github.com/Leviathan143/LootTweaker/wiki/Method-Documentation-Format).
 
 # **Conditions**
 `LootCondition randomChance(float chance)`
@@ -14,8 +14,8 @@ Returns a *killed_by_player* condition that is true if the entity was killed by 
 `LootCondition killedByNonPlayer()`
 Returns a *killed_by_player* condition that is true if the entity was killed by a non-player
 
-`LootCondition parse(String json)`
-Returns the passed JSON string as a LootCondition.
+`LootCondition parse(IData json)`
+Returns the passed JSON as a LootCondition.
 
 *entity_properties* and *entity_scores* do not have helper methods as they are too complex.
 
@@ -38,13 +38,13 @@ Returns a *set_damage* function that uses the specified parameters
 `LootFunction setMetadata(int min, int max)`
 Returns a *set_data* function that uses the specified parameters
 
-`LootFunction setNBT(String nbtAsJson)`
-Parses the supplied JSON string into NBT and returns a *set_nbt* function that uses the specified NBT.
+`LootFunction setNBT(IData nbtAsJson)`
+Parses the supplied JSON into NBT and returns a *set_nbt* function that uses the specified NBT.
 
 `LootFunction smelt()`
 Returns a *furnace_smelt* function
 
-`LootFunction parse(String json)`
-Returns the passed JSON string as a LootFunction.
+`LootFunction parse(IData json)`
+Returns the passed JSON as a LootFunction.
 
 *set_attributes* does not have a helper method as it is too complex
