@@ -16,4 +16,5 @@
 
 [[Tips And Tricks]]  
 [[Example Script]]  
+[[Deprecations]]  
 [[Troubleshooting]]  
