@@ -32,7 +32,7 @@ Returns a *looting_enchant* function that uses the specified parameters
 `LootFunction setCount(int min, int max)`
 Returns a *set_count* function that uses the specified parameters
 
-`LootFunction setDamage(int min, int max)`
+`LootFunction setDamage(float min, float max)`
 Returns a *set_damage* function that uses the specified parameters
 
 `LootFunction setMetadata(int min, int max)`
