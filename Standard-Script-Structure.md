@@ -5,7 +5,7 @@
 In CraftTweaker and most of its add-ons/plugins, a single operation (e.g adding a recipe, removing a recipe) is performed by calling a single method. Most of these methods are also static. LootTweaker does not follow this pattern because it is not ideal for interacting with the loot table system.
 In LootTweaker the general pattern is one or two methods to get the object you want to modify, followed by a single method to perform the modification. Almost all LootTweaker methods are instance methods.
 
-**Instance vs static**
+**Instance vs static**  
 ZenScript (The language all MineTweaker/CraftTweaker scripts are written in) supports a particular way of programming called OOP (Object Oriented Programming). In OOP the concepts of *objects* and *classes* are very important. A *class* is like a blueprint, it defines how something is made and how it works. An *object* is the result of using a *class* as a blueprint to create something, the resulting thing is called an *instance*.
 To use a static field or method you only need to know the *class*. `LootTables.getTable()` is an example of a static method.  When talking about them, static methods will be referred to using the notation `class.method()` (e.g `LootTable.getPool()`, `LootPool.removeEntry()`).  
 To use an instance field or method you need an *instance* of the *class*. `LootPool.removeEntry()` is an example of an instance method, an *instance* of `LootPool` is required in order to call it. When talking about them, instance methods will be referred to using the notation `class#method()` (e.g `LootTable#getPool()`, `LootPool#removeEntry()`). Note that this is notation, **not** how they are used in code.
